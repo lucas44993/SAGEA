@@ -1,0 +1,57 @@
+# 🐳 Comandos Docker Compose
+
+## Para rodar o backend com as novas alterações:
+
+```bash
+# 1. Parar e remover containers (opcional, mas recomendado)
+docker compose down
+
+# 2. Reconstruir e subir os containers
+docker compose up -d --build
+
+# 3. Ver logs do backend para acompanhar a inicialização
+docker compose logs -f backend-api
+
+# 4. Ver logs do MySQL
+docker compose logs -f mysql
+
+# 5. Ver status dos containers
+docker compose ps
+```
+
+## Comandos úteis:
+
+```bash
+# Parar containers
+docker compose stop
+
+# Iniciar containers (sem rebuild)
+docker compose start
+
+# Parar e remover containers + volumes (CUIDADO: apaga dados)
+docker compose down -v
+
+# Ver logs em tempo real
+docker compose logs -f
+
+# Acessar shell do container do backend
+docker compose exec backend-api sh
+
+# Acessar MySQL via CLI
+docker compose exec mysql mysql -uroot -proot backend_db
+```
+
+## Se ainda houver problemas:
+
+```bash
+# Limpar tudo e começar do zero
+docker compose down -v
+docker compose up -d --build
+
+# Verificar se o MySQL está healthy
+docker compose ps mysql
+
+# Ver logs de erro específicos
+docker compose logs backend-api | grep -i error
+```
+
