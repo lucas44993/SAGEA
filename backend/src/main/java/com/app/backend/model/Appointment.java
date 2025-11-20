@@ -33,11 +33,11 @@ public class Appointment {
     private LocalDate date;
 
     @Column(nullable = false, length = 5)
-    private String time; // Formato "HH:mm"
+    private String time;
 
     @Column(nullable = false, length = 20)
     @Builder.Default
-    private String status = "pending"; // "pending", "completed", "failed"
+    private String status = "pending";
 
     @Column(name = "created_at", nullable = false, updatable = false)
     private LocalDateTime createdAt;

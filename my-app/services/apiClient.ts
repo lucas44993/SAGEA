@@ -2,7 +2,7 @@ import AsyncStorage from '@react-native-async-storage/async-storage';
 import axios, { AxiosError, AxiosInstance } from 'axios';
 import Constants from 'expo-constants';
 
-const DEFAULT_API_URL = 'http://SAGEA.ddns.net:8080/api';
+const DEFAULT_API_URL = 'http://localhost:8080/api';
 
 const getApiUrl = (): string => {
   try {

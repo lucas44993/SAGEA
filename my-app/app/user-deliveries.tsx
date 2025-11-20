@@ -97,7 +97,6 @@ export default function UserDeliveriesScreen() {
                     Agendado em: {new Date(delivery.createdAt).toLocaleDateString('pt-BR')}
                   </ThemedText>
 
-                  {/* Badge posicionada no canto inferior direito */}
                   <ThemedView style={userDeliveriesStyles.statusBadgeBottomRightWrapper}>
                     <StatusBadge status={delivery.status} />
                   </ThemedView>

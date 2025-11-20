@@ -30,13 +30,16 @@ const withNetworkSecurityConfig = (config) => {
       'network_security_config.xml'
     );
 
+    const allowedDomains = [
+      'localhost',
+      '10.0.2.2',
+      '127.0.0.1',
+    ].map(domain => `        <domain includeSubdomains="true">${domain}</domain>`).join('\n');
+
     const networkSecurityConfigContent = `<?xml version="1.0" encoding="utf-8"?>
 <network-security-config>
     <domain-config cleartextTrafficPermitted="true">
-        <domain includeSubdomains="true">SAGEA.ddns.net</domain>
-        <domain includeSubdomains="true">localhost</domain>
-        <domain includeSubdomains="true">10.0.2.2</domain>
-        <domain includeSubdomains="true">127.0.0.1</domain>
+${allowedDomains}
     </domain-config>
     <base-config cleartextTrafficPermitted="true">
         <trust-anchors>

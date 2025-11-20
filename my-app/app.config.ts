@@ -51,10 +51,9 @@ export default ({ config }: ConfigContext): ExpoConfig => ({
   },
   extra: {
     router: {},
-    apiUrl: 'http://SAGEA.ddns.net:8080/api',
+    apiUrl: process.env.EXPO_PUBLIC_API_URL || 'http://localhost:8080/api',
     eas: {
-      projectId: '0f7701f9-2da0-4c59-ac20-89bfad9484b0',
+      projectId: process.env.EAS_PROJECT_ID || 'your-eas-project-id',
     },
   },
-  owner: 'lucas44993',
 });

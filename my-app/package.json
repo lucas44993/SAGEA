@@ -49,7 +49,6 @@
     "name": "SAGEA",
     "slug": "sagea",
     "version": "1.0.0",
-    "owner": "lucas44993",
     "orientation": "portrait",
     "platforms": [
       "ios",

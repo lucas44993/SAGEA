@@ -42,3 +42,6 @@ app-example
 /ios
 /android
 .env
+
+# Android local configuration (contém caminhos específicos do usuário)
+android/local.properties

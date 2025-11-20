@@ -41,7 +41,6 @@ export default function UserDashboardScreen() {
 
   return (
     <>
-      {/* 🔹 Define o título da tela e o texto do botão Voltar */}
       <Stack.Screen
         options={{
           title: '',

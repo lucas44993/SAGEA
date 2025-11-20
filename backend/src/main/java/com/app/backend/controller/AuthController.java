@@ -42,8 +42,6 @@ public class AuthController {
 
     @PostMapping("/logout")
     public ResponseEntity<Void> logout() {
-        // Em uma implementação stateless com JWT, o logout é feito no frontend
-        // removendo o token. Aqui apenas retornamos sucesso.
         return ResponseEntity.ok().build();
     }
 }

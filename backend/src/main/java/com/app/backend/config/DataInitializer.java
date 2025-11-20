@@ -14,7 +14,6 @@ public class DataInitializer implements CommandLineRunner {
 
     @Override
     public void run(String... args) {
-        // Criar role ADMIN se não existir
         if (roleRepository.findByName("ADMIN").isEmpty()) {
             Role adminRole = new Role();
             adminRole.setName("ADMIN");
@@ -22,7 +21,6 @@ public class DataInitializer implements CommandLineRunner {
             roleRepository.save(adminRole);
         }
 
-        // Criar role USER se não existir
         if (roleRepository.findByName("USER").isEmpty()) {
             Role userRole = new Role();
             userRole.setName("USER");

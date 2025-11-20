@@ -25,7 +25,6 @@ export default function CreateUserScreen() {
 
   return (
     <>
-      {/* Configuração do header para que o botão "Voltar" fique em branco */}
       <Stack.Screen
         options={{
           title: '',
